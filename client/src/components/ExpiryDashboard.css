@@ -1,0 +1,144 @@
+/* =========================
+   ExpiryDashboard.css
+   ========================= */
+
+/* Container */
+.dashboard-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Heading */
+.dashboard-container h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Filter label + input */
+.dashboard-filter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  font-size: 16px;
+  color: #374151;
+}
+
+.dashboard-filter input {
+  width: 70px;
+  margin: 0 8px;
+  padding: 6px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.dashboard-filter input:focus {
+  border-color: #0071ce;
+  box-shadow: 0 0 0 2px rgba(0, 113, 206, 0.2);
+}
+
+/* Table container */
+.table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 14px 16px;
+}
+
+thead th {
+  background: linear-gradient(135deg, #0071ce, #005fa3);
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+tbody tr:hover {
+  background-color: #eef6ff;
+  transition: background 0.2s ease;
+}
+
+/* Action buttons */
+button {
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button + button {
+  margin-left: 6px;
+}
+
+button.edit-btn {
+  background-color: #0071ce;
+  color: white;
+}
+
+button.edit-btn:hover {
+  background-color: #005fa3;
+}
+
+button.delete-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+button.delete-btn:hover {
+  background-color: #dc2626;
+}
+
+button.update-btn {
+  background-color: #22c55e;
+  color: white;
+}
+
+button.update-btn:hover {
+  background-color: #16a34a;
+}
+
+button.cancel-btn {
+  background-color: #6b7280;
+  color: white;
+}
+
+button.cancel-btn:hover {
+  background-color: #4b5563;
+}
+
+/* Empty state */
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+  font-style: italic;
+}
